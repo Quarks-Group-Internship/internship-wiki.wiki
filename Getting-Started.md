@@ -1,3 +1,4 @@
+# The Dev Environment
 This section ensures interns have the right tools and initial setup for success.
 
 ## Setting Up Your Machine
