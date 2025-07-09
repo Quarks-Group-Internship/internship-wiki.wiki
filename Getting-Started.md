@@ -1,7 +1,7 @@
 # The Development Environment
 This section ensures interns have the right tools and initial setup for success.
 
-## 1.1. Setting Up Your Machine
+## Setting Up Your Machine
 
 * Content: Step-by-step instructions for installing essential software.
 
